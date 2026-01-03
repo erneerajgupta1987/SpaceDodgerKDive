@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Dodger - Neon Arcade</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Outfit:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-layer">
+            <div id="score-display">SCORE: <span id="score">0</span></div>
+            
+            <div id="start-screen" class="screen active">
+                <h1 class="title">SPACE <span class="highlight">DODGER</span></h1>
+                <p class="subtitle">AVOID THE ASTEROIDS. SURVIVE.</p>
+                <button id="start-btn" class="neon-btn">INITIALIZE MISSION</button>
+            </div>
+
+            <div id="game-over-screen" class="screen hidden">
+                <h2 class="title warning">CRITICAL FAILURE</h2>
+                <p class="subtitle">FINAL SCORE: <span id="final-score">0</span></p>
+                <button id="restart-btn" class="neon-btn">RETRY MISSION</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
